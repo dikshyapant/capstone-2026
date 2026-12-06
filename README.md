@@ -1,6 +1,8 @@
 # 🦋 The Butterfly Project — Lupus Medication Adherence App
 **Team 5 | Team Monarch | Capstone II | Fall 2026**
 
+**GitHub:** https://github.com/dikshyapant/capstone-2026
+
 ---
 
 ## Project Overview
@@ -46,6 +48,8 @@ See [CONTRIBUTIONS.md](./CONTRIBUTIONS.md) for a full breakdown of individual wo
 capstone-2026/
 ├── README.md
 ├── CONTRIBUTIONS.md
+├── user-manual.md                # End-user guide for patients and clinicians
+├── images/                       # Images used in the docs
 │
 ├── Source_Code/
 │   └── Frontend/
@@ -53,13 +57,10 @@ capstone-2026/
 │           └── ButterflyApp/     # Native Android app (Kotlin + Jetpack Compose)
 │
 ├── Testing/
-│   ├── test_cases/
-│   └── test_results/
+│   └── Team_Monarch_ATP_Lupus_Butterfly.pdf   # Acceptance test cases, results, defect log
 │
 └── Documentation/
-    ├── SRS/
-    ├── design_diagrams/
-    └── wireframes/
+    └── wireframes/               # UI mockups
 ```
 
 ---
@@ -68,10 +69,14 @@ capstone-2026/
 
 **All you need is Android Studio installed.** The app already points at a live, shared Supabase backend, so cloning this repo and hitting Run is enough.
 
-1. Open **Android Studio** → **Open** → select `Source_Code/Frontend/mobile/ButterflyApp`. Let it sync (accept any AGP/Gradle upgrade prompt).
-2. Hit **Run ▶** on an emulator (Pixel + API 34 recommended) or a physical device.
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/dikshyapant/capstone-2026.git
+   ```
+2. Open **Android Studio** → **Open** → select `Source_Code/Frontend/mobile/ButterflyApp`. Let it sync (accept any AGP/Gradle upgrade prompt).
+3. Hit **Run ▶** on an emulator (Pixel + API 34 recommended) or a physical device.
 
-Full details, including exactly what each screen does, are in [`ButterflyApp/README.md`](./Source_Code/Frontend/mobile/ButterflyApp/README.md).
+Full details, including exactly what each screen does, are in [`ButterflyApp/README.md`](./Source_Code/Frontend/mobile/ButterflyApp/README.md). For how to use the app, see the [User Manual](./user-manual.md).
 
 ---
 
@@ -92,7 +97,7 @@ Full details, including exactly what each screen does, are in [`ButterflyApp/REA
 - Same Account menu as patients (info, notifications, privacy, help, logout)
 
 ### CR-02: Adherence Halo & Double Monarch Days
-A dose logged within 1 hour of its scheduled time (either side) counts as on-time and earns the halo. Consecutive on-time days build a streak; **every 2nd consecutive day** is a Double Monarch Day and pays $4 instead of $2 — per the approved Project Plan / CR-02.
+A dose logged within 1 hour of its scheduled time (either side) counts as on-time and earns the halo. Consecutive on-time days build a streak; **every 2nd consecutive day** is a Double Monarch Day and pays 4 BB instead of 2 BB — per the approved Project Plan / CR-02.
 
 ---
 
@@ -126,15 +131,16 @@ A dose logged within 1 hour of its scheduled time (either side) counts as on-tim
 
 ---
 
+## Testing
+Acceptance test cases, results (10/10 passed), and the defect log are in [`Testing/Team_Monarch_ATP_Lupus_Butterfly.pdf`](./Testing/Team_Monarch_ATP_Lupus_Butterfly.pdf).
+
+---
+
+## UI Design / Wireframes
+UI mockups are located in [`Documentation/wireframes`](./Documentation/wireframes).
 
 ---
 
 ## Roadmap
 - Bluetooth smart bottle cap hardware integration
 - Live push notifications (notification *preference* is already stored per-user; delivery isn't wired up yet)
-
-
----
-
-## UI Design / Wireframes
-UI mockups are located in `Documentation/wireframes`.
