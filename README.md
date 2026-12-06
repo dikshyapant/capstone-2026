@@ -1,7 +1,9 @@
 # 🦋 The Butterfly Project — Lupus Medication Adherence App
 **Team 5 | Team Monarch | Capstone II | Fall 2026**
 
-**GitHub:** https://github.com/dikshyapant/capstone-2026
+- **GitHub:** https://github.com/dikshyapant/capstone-2026
+- **Download APK (v1.0):** https://github.com/dikshyapant/capstone-2026/releases/download/v1.0/app-release.apk
+- **Releases page:** https://github.com/dikshyapant/capstone-2026/releases/latest
 
 ---
 
@@ -67,7 +69,11 @@ capstone-2026/
 
 ## How to Run the App
 
-**All you need is Android Studio installed.** The app already points at a live, shared Supabase backend, so cloning this repo and hitting Run is enough.
+**Quickest way to try it:** download [`app-release.apk`](https://github.com/dikshyapant/capstone-2026/releases/download/v1.0/app-release.apk) on an Android 8.0+ phone and install it (allow "Install unknown apps" when prompted). No Android Studio needed.
+
+**To build from source:**
+
+All you need is Android Studio installed. The app already points at a live, shared Supabase backend, so cloning this repo and hitting Run is enough.
 
 1. Clone the repo:
    ```bash
