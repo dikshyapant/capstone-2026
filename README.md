@@ -126,8 +126,6 @@ A dose logged within 1 hour of its scheduled time (either side) counts as on-tim
 
 ---
 
-## Testing
-Test cases and results are tracked in `/Testing`.
 
 ---
 
